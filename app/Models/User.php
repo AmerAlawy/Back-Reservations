@@ -10,6 +10,7 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
 
+
 class User extends Authenticatable
 {
     /** @use HasFactory<UserFactory> */
@@ -50,5 +51,9 @@ class User extends Authenticatable
                 public function shaleh()
     {
         return $this->hasMany(Shaleh::class);
+    }
+       public function bookings()
+    {
+        return $this->hasMany(Booking::class);
     }
 }
